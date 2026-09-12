@@ -4,7 +4,7 @@ A modern web component built with Svelte, TypeScript, and Vite. This template cr
 
 ## Features
 
-- 🧩 **Web Component**: Built as a native custom element (`<svelte-vite-app>`)
+- 🧩 **Web Component**: Built as a native custom element (`<svelte-app-web-component>`)
 - 📦 **Multiple Distribution Formats**: 
   - ES Module (ESM)
   - Universal Module Definition (UMD)
@@ -49,21 +49,21 @@ A modern web component built with Svelte, TypeScript, and Vite. This template cr
 
 ### In HTML (ESM)
 ```html
-<script type="module" src="/dist/svelte-vite-app.es.js"></script>
-<svelte-vite-app></svelte-vite-app>
+<script type="module" src="/dist/webcomponent-svelte.es.js"></script>
+<svelte-app-web-component></svelte-app-web-component>
 ```
 
 ### In HTML (UMD)
 ```html
-<script src="/dist/svelte-vite-app.umd.js"></script>
-<svelte-vite-app></svelte-vite-app>
+<script src="/dist/webcomponent-svelte.umd.js"></script>
+<svelte-app-web-component></svelte-app-web-component>
 ```
 
 ### In JavaScript/TypeScript (ESM)
 ```typescript
 import 'webcomponent-svelte'
 // The custom element is now registered and ready to use
-document.body.innerHTML = '<svelte-vite-app></svelte-vite-app>'
+document.body.innerHTML = '<svelte-app-web-component></svelte-app-web-component>'
 ```
 
 ### In a Node.js environment
@@ -83,7 +83,7 @@ require('webcomponent-svelte')
 
 ## Project Structure
 
-- `src/FutureEdMobilityExplorer.wc.svelte` - Main web component implementation
+- `src/App.wc.svelte` - Main web component implementation
 - `src/main.ts` - Web component registration and exports
 - `bundled.html` - Demo page for the built web component
 - `vite.config.ts` - Build and development configuration
